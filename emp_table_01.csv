@@ -1,0 +1,7 @@
+EMPLOYEE_ID,EMPLOYEE_NAME,EMAIL_ID,PHONE_NUMBER,GENDER,DATE_OF_BIRTH,DATE_OF_JOINING,DESIGNATION,DEPARTMENT,SALARY
+1002,Priya Patel,priya.patel@company.com,9876543211,F,1994-08-22,2021-03-10,Business Analyst,Business,90000
+1005,Vikram Singh,vikram.singh@company.com,9876543214,M,1988-09-30,2018-07-23,Project Manager,PMO,90000
+1008,Meera Nair,meera.nair@company.com,9876543217,F,1996-03-11,2024-04-01,Data Analyst,Analytics,90000
+1011,Arjun Mehta,arjun.mehta@gmail.com,9876543221,Male,1995-04-17,2022-02-15,Data Engineer,IT,88000
+1012,Sneha Kulkarni,sneha.kulkarni@gmail.com,9876543222,Female,1993-09-28,2022-05-20,Business Analyst,Finance,76000
+1013,Karan Gupta,karan.gupta@gmail.com,9876543223,Male,1991-07-14,2023-01-10,Cloud Engineer,IT,92000

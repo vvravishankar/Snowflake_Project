@@ -1,0 +1,122 @@
+[
+  {
+    "EMPLOYEE_ID": 1001,
+    "ADDRESS": {
+      "HOUSE_NO": "12A",
+      "STREET": "Link Road",
+      "AREA": "Andheri West",
+      "CITY": "Mumbai",
+      "STATE": "Maharashtra",
+      "PINCODE": "400053",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1002,
+    "ADDRESS": {
+      "HOUSE_NO": "45",
+      "STREET": "MG Road",
+      "AREA": "Shivajinagar",
+      "CITY": "Pune",
+      "STATE": "Maharashtra",
+      "PINCODE": "411005",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1003,
+    "ADDRESS": {
+      "HOUSE_NO": "88",
+      "STREET": "Outer Ring Road",
+      "AREA": "Marathahalli",
+      "CITY": "Bangalore",
+      "STATE": "Karnataka",
+      "PINCODE": "560037",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1004,
+    "ADDRESS": {
+      "HOUSE_NO": "22B",
+      "STREET": "Hitech City Road",
+      "AREA": "Madhapur",
+      "CITY": "Hyderabad",
+      "STATE": "Telangana",
+      "PINCODE": "500081",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1005,
+    "ADDRESS": {
+      "HOUSE_NO": "15",
+      "STREET": "OMR",
+      "AREA": "Sholinganallur",
+      "CITY": "Chennai",
+      "STATE": "Tamil Nadu",
+      "PINCODE": "600119",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1006,
+    "ADDRESS": {
+      "HOUSE_NO": "101",
+      "STREET": "Janpath Road",
+      "AREA": "Connaught Place",
+      "CITY": "Delhi",
+      "STATE": "Delhi",
+      "PINCODE": "110001",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1007,
+    "ADDRESS": {
+      "HOUSE_NO": "7C",
+      "STREET": "SG Highway",
+      "AREA": "Thaltej",
+      "CITY": "Ahmedabad",
+      "STATE": "Gujarat",
+      "PINCODE": "380054",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1008,
+    "ADDRESS": {
+      "HOUSE_NO": "55",
+      "STREET": "Marine Drive",
+      "AREA": "Ernakulam",
+      "CITY": "Kochi",
+      "STATE": "Kerala",
+      "PINCODE": "682031",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1009,
+    "ADDRESS": {
+      "HOUSE_NO": "10",
+      "STREET": "Park Street",
+      "AREA": "Park Circus",
+      "CITY": "Kolkata",
+      "STATE": "West Bengal",
+      "PINCODE": "700017",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1010,
+    "ADDRESS": {
+      "HOUSE_NO": "33",
+      "STREET": "MI Road",
+      "AREA": "C-Scheme",
+      "CITY": "Jaipur",
+      "STATE": "Rajasthan",
+      "PINCODE": "302001",
+      "COUNTRY": "India"
+    }
+  }
+]

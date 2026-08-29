@@ -1,0 +1,11 @@
+EMPLOYEE_ID,EMPLOYEE_NAME,EMAIL_ID,PHONE_NUMBER,GENDER,DATE_OF_BIRTH,DATE_OF_JOINING,DESIGNATION,DEPARTMENT,SALARY
+1001,Rahul Sharma,rahul.sharma@company.com,9876543210,M,1992-05-15,2020-01-20,Software Engineer,Engineering,85000
+1002,Priya Patel,priya.patel@company.com,9876543211,F,1994-08-22,2021-03-10,Business Analyst,Business,78000
+1003,Amit Kumar,amit.kumar@company.com,9876543212,M,1990-11-12,2019-06-17,Data Engineer,Technology,120000
+1004,Sneha Reddy,sneha.reddy@company.com,9876543213,F,1993-04-08,2022-02-14,QA Engineer,Quality,70000
+1005,Vikram Singh,vikram.singh@company.com,9876543214,M,1988-09-30,2018-07-23,Project Manager,PMO,145000
+1006,Anjali Gupta,anjali.gupta@company.com,9876543215,F,1995-01-18,2023-01-09,HR Executive,Human Resources,65000
+1007,Karan Mehta,karan.mehta@company.com,9876543216,M,1991-07-25,2020-09-15,Cloud Engineer,Technology,115000
+1008,Meera Nair,meera.nair@company.com,9876543217,F,1996-03-11,2024-04-01,Data Analyst,Analytics,80000
+1009,Rohit Verma,rohit.verma@company.com,9876543218,M,1989-12-05,2017-11-20,Architect,Technology,180000
+1010,Pooja Shah,pooja.shah@company.com,9876543219,F,1997-06-28,2024-06-17,Support Engineer,Operations,60000

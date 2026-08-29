@@ -1,0 +1,74 @@
+[
+  {
+    "EMPLOYEE_ID": 1002,
+    "ADDRESS": {
+      "HOUSE_NO": "78",
+      "STREET": "Baner Road",
+      "AREA": "Baner",
+      "CITY": "Pune",
+      "STATE": "Maharashtra",
+      "PINCODE": "411045",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1005,
+    "ADDRESS": {
+      "HOUSE_NO": "220",
+      "STREET": "Anna Salai",
+      "AREA": "Teynampet",
+      "CITY": "Chennai",
+      "STATE": "Tamil Nadu",
+      "PINCODE": "600018",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1008,
+    "ADDRESS": {
+      "HOUSE_NO": "99",
+      "STREET": "MG Road",
+      "AREA": "Panampilly Nagar",
+      "CITY": "Kochi",
+      "STATE": "Kerala",
+      "PINCODE": "682036",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1011,
+    "ADDRESS": {
+      "HOUSE_NO": "15A",
+      "STREET": "Whitefield Main Road",
+      "AREA": "Whitefield",
+      "CITY": "Bangalore",
+      "STATE": "Karnataka",
+      "PINCODE": "560066",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1012,
+    "ADDRESS": {
+      "HOUSE_NO": "24",
+      "STREET": "FC Road",
+      "AREA": "Shivajinagar",
+      "CITY": "Pune",
+      "STATE": "Maharashtra",
+      "PINCODE": "411004",
+      "COUNTRY": "India"
+    }
+  },
+  {
+    "EMPLOYEE_ID": 1013,
+    "ADDRESS": {
+      "HOUSE_NO": "302",
+      "STREET": "Gachibowli Main Road",
+      "AREA": "Gachibowli",
+      "CITY": "Hyderabad",
+      "STATE": "Telangana",
+      "PINCODE": "500032",
+      "COUNTRY": "India"
+    }
+  }
+]
